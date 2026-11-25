@@ -25,3 +25,21 @@ import matematicas
 ## para hacer uso de uno de las funciones tengo que acceder al archivo luego un punto y el nombre del dato, funcion que deseamos utilizar
 matematicas.resta(5,8)
 ```
+
+## 3. Inportar solo lo neceario (from ... import)
+A veces es necesario importar solo una parte del modulo, esto se usa cuando deseamos utilizar partes especificas de un modulo. Para esto usamos `from nombre_modulo import parte_especifica`
+`matematics.py`
+```python
+def resta(a,b):
+    return a-b
+def suma(a,b):
+    return a+b
+PI=3.1413
+```
+`main.py`
+```python
+from matematicas import PI
+```
+### PAQUETES (Carpetas de modulos)
+Cuando el proyecto empiesa a creer los modulos se ordenan en carpetas 
+
